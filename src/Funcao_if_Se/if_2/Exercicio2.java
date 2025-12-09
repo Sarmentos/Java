@@ -6,7 +6,6 @@ public class Exercicio2 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
 
-        System.out.print("Entre com um numero : ");
         int numero = scan.nextInt();
 
         if (numero % 2 == 0){
