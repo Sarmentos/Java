@@ -19,7 +19,7 @@ public class Exercicio5 {
 
     private  static void Resultado(){
         if (multiplo){
-            System.out.println("Multiplos de 3 é 5");
+            System.out.println("Multiplo de 3 é 5");
         }else {
             System.out.println("Não e multiplo");
         }
